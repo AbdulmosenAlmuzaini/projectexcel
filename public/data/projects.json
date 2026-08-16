@@ -1,0 +1,282 @@
+[
+  {
+    "id": "hr-personnel-system",
+    "title_ar": "نظام إدارة شؤون الموظفين",
+    "category": "الموارد البشرية",
+    "description_ar": "مشروع Excel في مجال الموارد البشرية يضم 8 أوراق عمل، من أبرزها: الإعدادات، الأفراد، الحركة اليومية، المتابعة.",
+    "excel_file": "project.xlsx",
+    "cover": "/portfolio/hr-personnel-system/01-sheet-8.png",
+    "previews": [
+      "/portfolio/hr-personnel-system/01-sheet-8.png",
+      "/portfolio/hr-personnel-system/02-sheet-1.png"
+    ],
+    "features": [
+      "لوحة تحكم تفاعلية",
+      "تقارير وملخصات",
+      "إدارة بيانات الموظفين",
+      "تسجيل ومتابعة العمليات",
+      "يتضمن 2 مخططًا داخل المصنف",
+      "حسابات وصيغ مترابطة بين البيانات والنتائج"
+    ],
+    "sheets": [
+      "الإعدادات",
+      "الأفراد",
+      "الحركة اليومية",
+      "المتابعة",
+      "الوحدات والأقسام",
+      "ملف الفرد",
+      "التقارير",
+      "لوحة التحكم"
+    ],
+    "score": 9,
+    "privacy": {
+      "needs_data_cleaning_before_publication": true,
+      "sensitive_sheets_excluded_from_previews": [
+        "الأفراد",
+        "الحركة اليومية",
+        "الوحدات والأقسام",
+        "ملف الفرد",
+        "التقارير"
+      ],
+      "detected_risk_types": [
+        "حقول أسماء/بيانات شخصية أو عملاء",
+        "رقم جوال",
+        "رقم هوية محتمل"
+      ]
+    }
+  },
+  {
+    "id": "sales-commissions",
+    "title_ar": "نظام المبيعات وعمولات الموظفين",
+    "category": "المبيعات والعمولات",
+    "description_ar": "مشروع Excel في مجال المبيعات والعمولات يضم 4 أوراق عمل، من أبرزها: Sales، Employees، Dashboard، Settings.",
+    "excel_file": "project.xlsx",
+    "cover": "/portfolio/sales-commissions/01-settings.png",
+    "previews": [
+      "/portfolio/sales-commissions/01-settings.png"
+    ],
+    "features": [
+      "لوحة تحكم تفاعلية",
+      "إدارة بيانات الموظفين",
+      "إدارة المبيعات",
+      "يتضمن 1 مخططًا داخل المصنف",
+      "حسابات وصيغ مترابطة بين البيانات والنتائج"
+    ],
+    "sheets": [
+      "Sales",
+      "Employees",
+      "Dashboard",
+      "Settings"
+    ],
+    "score": 9,
+    "privacy": {
+      "needs_data_cleaning_before_publication": true,
+      "sensitive_sheets_excluded_from_previews": [
+        "Sales",
+        "Employees",
+        "Settings"
+      ],
+      "detected_risk_types": [
+        "حقول أسماء/بيانات شخصية أو عملاء",
+        "رقم هوية محتمل"
+      ]
+    },
+    "preview_note_ar": "حُجبت لوحة المبيعات لأنها تعرض أسماء؛ المعاينة المنشورة تعرض إعدادات النظام الآمنة."
+  },
+  {
+    "id": "maintenance-rounds",
+    "title_ar": "إدارة جولات وبلاغات الصيانة",
+    "category": "الصيانة والتشغيل",
+    "description_ar": "مشروع Excel في مجال الصيانة والتشغيل يضم 4 أوراق عمل، من أبرزها: لوحة التحكم، سجل الجولات، بلاغات الصيانة، القوائم.",
+    "excel_file": "project.xlsx",
+    "cover": "/portfolio/maintenance-rounds/01-sheet-1.png",
+    "previews": [
+      "/portfolio/maintenance-rounds/01-sheet-1.png",
+      "/portfolio/maintenance-rounds/02-sheet-4.png"
+    ],
+    "features": [
+      "لوحة تحكم تفاعلية",
+      "تسجيل ومتابعة العمليات",
+      "يتضمن 1 مخططًا داخل المصنف",
+      "حسابات وصيغ مترابطة بين البيانات والنتائج"
+    ],
+    "sheets": [
+      "لوحة التحكم",
+      "سجل الجولات",
+      "بلاغات الصيانة",
+      "القوائم"
+    ],
+    "score": 9,
+    "privacy": {
+      "needs_data_cleaning_before_publication": true,
+      "sensitive_sheets_excluded_from_previews": [
+        "سجل الجولات",
+        "بلاغات الصيانة"
+      ],
+      "detected_risk_types": [
+        "رقم هوية محتمل"
+      ]
+    }
+  },
+  {
+    "id": "hr-system",
+    "title_ar": "نظام الموارد البشرية",
+    "category": "الموارد البشرية",
+    "description_ar": "مشروع Excel في مجال الموارد البشرية يضم 7 أوراق عمل، من أبرزها: لوحة التحكم، بيانات الموظفين، الحضور والانصراف، رصيد الإجازات.",
+    "excel_file": "project.xlsx",
+    "cover": "/portfolio/hr-system/01-sheet-1.png",
+    "previews": [
+      "/portfolio/hr-system/01-sheet-1.png"
+    ],
+    "features": [
+      "لوحة تحكم تفاعلية",
+      "إدارة بيانات الموظفين",
+      "متابعة الحضور والانصراف",
+      "إدارة الرواتب",
+      "يتضمن 2 مخططًا داخل المصنف",
+      "حسابات وصيغ مترابطة بين البيانات والنتائج"
+    ],
+    "sheets": [
+      "لوحة التحكم",
+      "بيانات الموظفين",
+      "الحضور والانصراف",
+      "رصيد الإجازات",
+      "طلبات الإجازات",
+      "الرواتب",
+      "تقييم الأداء"
+    ],
+    "score": 8,
+    "privacy": {
+      "needs_data_cleaning_before_publication": true,
+      "sensitive_sheets_excluded_from_previews": [
+        "بيانات الموظفين",
+        "الحضور والانصراف",
+        "رصيد الإجازات",
+        "طلبات الإجازات",
+        "الرواتب",
+        "تقييم الأداء"
+      ],
+      "detected_risk_types": [
+        "بريد إلكتروني",
+        "حقول أسماء/بيانات شخصية أو عملاء",
+        "رقم جوال",
+        "رقم هوية محتمل"
+      ]
+    }
+  },
+  {
+    "id": "attendance",
+    "title_ar": "كشف الحضور والانصراف المطور",
+    "category": "الحضور والانصراف",
+    "description_ar": "مشروع Excel في مجال الحضور والانصراف يضم 1 أوراق عمل، من أبرزها: كشف الدوام.",
+    "excel_file": "project.xlsx",
+    "cover": null,
+    "previews": [],
+    "features": [
+      "متابعة الحضور والانصراف",
+      "حسابات وصيغ مترابطة بين البيانات والنتائج"
+    ],
+    "sheets": [
+      "كشف الدوام"
+    ],
+    "score": 7,
+    "privacy": {
+      "needs_data_cleaning_before_publication": true,
+      "sensitive_sheets_excluded_from_previews": [
+        "كشف الدوام"
+      ],
+      "detected_risk_types": [
+        "حقول أسماء/بيانات شخصية أو عملاء"
+      ]
+    },
+    "preview_note_ar": "لم تُنشأ معاينة لأن ورقة المشروع الوحيدة تعرض بيانات حضور مرتبطة بالأسماء."
+  },
+  {
+    "id": "inventory-lookup",
+    "title_ar": "دليل الأصناف وجلب البيانات",
+    "category": "المخزون والأصناف",
+    "description_ar": "مشروع Excel في مجال المخزون والأصناف يضم 2 أوراق عمل، من أبرزها: بيانات الأصناف، جلب البيانات.",
+    "excel_file": "project.xlsx",
+    "cover": "/portfolio/inventory-lookup/01-sheet-2.png",
+    "previews": [
+      "/portfolio/inventory-lookup/01-sheet-2.png"
+    ],
+    "features": [
+      "إدارة الأصناف والمخزون",
+      "حسابات وصيغ مترابطة بين البيانات والنتائج"
+    ],
+    "sheets": [
+      "بيانات الأصناف",
+      "جلب البيانات"
+    ],
+    "score": 7,
+    "privacy": {
+      "needs_data_cleaning_before_publication": true,
+      "sensitive_sheets_excluded_from_previews": [
+        "بيانات الأصناف"
+      ],
+      "detected_risk_types": [
+        "رقم هوية محتمل"
+      ]
+    }
+  },
+  {
+    "id": "debit-credit",
+    "title_ar": "إدارة المدين والدائن",
+    "category": "التقارير المالية",
+    "description_ar": "مشروع Excel في مجال التقارير المالية يضم 2 أوراق عمل، من أبرزها: القيود اليومية، ملخص الحسابات.",
+    "excel_file": "project.xlsx",
+    "cover": "/portfolio/debit-credit/01-sheet-2.png",
+    "previews": [
+      "/portfolio/debit-credit/01-sheet-2.png"
+    ],
+    "features": [
+      "تقارير وملخصات",
+      "تسجيل ومتابعة العمليات",
+      "يتضمن 1 مخططًا داخل المصنف",
+      "حسابات وصيغ مترابطة بين البيانات والنتائج"
+    ],
+    "sheets": [
+      "القيود اليومية",
+      "ملخص الحسابات"
+    ],
+    "score": 6,
+    "privacy": {
+      "needs_data_cleaning_before_publication": true,
+      "sensitive_sheets_excluded_from_previews": [
+        "القيود اليومية"
+      ],
+      "detected_risk_types": [
+        "رقم هوية محتمل"
+      ]
+    }
+  },
+  {
+    "id": "inventory-management",
+    "title_ar": "إدارة مخزون الأصناف",
+    "category": "المخزون والأصناف",
+    "description_ar": "مشروع Excel في مجال المخزون والأصناف يضم 2 أوراق عمل، من أبرزها: الأصناف، لوحة التحكم.",
+    "excel_file": "project.xlsx",
+    "cover": "/portfolio/inventory-management/01-sheet-2.png",
+    "previews": [
+      "/portfolio/inventory-management/01-sheet-2.png",
+      "/portfolio/inventory-management/02-sheet-1.png"
+    ],
+    "features": [
+      "لوحة تحكم تفاعلية",
+      "إدارة الأصناف والمخزون",
+      "يتضمن 1 مخططًا داخل المصنف",
+      "حسابات وصيغ مترابطة بين البيانات والنتائج"
+    ],
+    "sheets": [
+      "الأصناف",
+      "لوحة التحكم"
+    ],
+    "score": 6,
+    "privacy": {
+      "needs_data_cleaning_before_publication": false,
+      "sensitive_sheets_excluded_from_previews": [],
+      "detected_risk_types": []
+    }
+  }
+]
