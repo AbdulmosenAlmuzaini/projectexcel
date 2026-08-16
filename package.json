@@ -7,7 +7,7 @@
     "sync": "node scripts/sync-portfolio.mjs",
     "prepare-data": "node scripts/seed-admin-data.mjs",
     "dev": "npm run prepare-data && npm run sync && vinext dev",
-    "build": "npm run prepare-data && npm run sync && vinext build",
+    "build": "npm run prepare-data && vinext build",
     "start": "vinext start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
   },
